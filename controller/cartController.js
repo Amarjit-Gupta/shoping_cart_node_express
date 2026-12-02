@@ -7,8 +7,6 @@ export const addToCart = async (req, res) => {
     const { productId } = req.body;
     const userId = req.user;
 
-    console
-
     let cart = await Cart.findOne({ userId });
 
     if (!cart) {
